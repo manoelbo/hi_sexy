@@ -31,17 +31,16 @@
     "blog_highlights_3jr4Fn": {
       "type": "blog-highlights",
       "blocks": {
+        "article_nkirAL": {
+          "type": "article",
+          "settings": {
+            "article": "news/qual-e-o-novo-design-organizacional-de-uma-empresa-ai-first"
+          }
+        },
         "article_GWLyL9": {
           "type": "article",
           "settings": {
             "article": "news/tres-coisas-que-talvez-precisemos-manter-dificeis"
-          }
-        },
-        "article_nkirAL": {
-          "type": "article",
-          "disabled": true,
-          "settings": {
-            "article": "news/o-que-lideres-realmente-precisam-saber-sobre-inteligencia-artificial"
           }
         },
         "article_bdtFg9": {
@@ -53,8 +52,8 @@
         }
       },
       "block_order": [
-        "article_GWLyL9",
         "article_nkirAL",
+        "article_GWLyL9",
         "article_bdtFg9"
       ],
       "custom_css": [
@@ -72,7 +71,7 @@
         "subtitle_size": 16,
         "bg_color": "#ffffff",
         "bg_gradient": "",
-        "layout": "col-md-12",
+        "layout": "col-md-6",
         "content_align_desktop": "text-lg-left",
         "content_align_mobile": "text-left",
         "pt_lg": 13,
