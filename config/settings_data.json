@@ -131,7 +131,7 @@
       "article-template": {
         "type": "article-template",
         "custom_css": [
-          "h3 {font-size: 1rem !important;}",
+          "h3 {font-size: 1.2rem !important;}",
           "h4 {font-size: 1rem !important;}"
         ],
         "settings": {
