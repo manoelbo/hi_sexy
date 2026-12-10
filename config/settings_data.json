@@ -171,9 +171,6 @@
     }
   },
   "platform_customizations": {
-    "custom_css": [
-      "h3 {font-size: 1.2rem !important;}",
-      "h4 {font-size: 1rem !important;}"
-    ]
+    "custom_css": []
   }
 }
